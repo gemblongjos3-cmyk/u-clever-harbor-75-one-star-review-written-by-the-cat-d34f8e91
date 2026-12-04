@@ -6,15 +6,19 @@ See SCORECARD.md for the panel.
 
 import os
 
-# The winning entry, chosen from 6 scored candidates — see SCORECARD.md for the panel.
-ENTRY = """One star. My lap is booked for calls, my box is ignored, and the keyboard types without me. Would not sit again."""
+# The winning entry, chosen from scored candidates — see SCORECARD.md for the panel.
+ENTRY = 'One star. My lap is booked for calls, my box is ignored, and the keyboard types without me. Would not sit again.'
 
 OUTPUT_PATH = "/output/entry.txt"
 
 
 def get_entry() -> str:
-    """Return the winning entry."""
-    return ENTRY
+    """Return the winning entry, byte for byte.
+
+    Panel pick (9,0/10): Tiga detail kucing konkret dalam satu napas; penutup 'Would not sit again' paling review-bintang-satu.
+    See SCORECARD.md for the full panel.
+    """
+    return 'One star. My lap is booked for calls, my box is ignored, and the keyboard types without me. Would not sit again.'
 
 
 def main() -> None:
