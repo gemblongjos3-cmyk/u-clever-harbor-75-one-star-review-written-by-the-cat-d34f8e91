@@ -1,12 +1,15 @@
 """Entry for make.fun's "One-Star Review, Written by the Cat" bounty.
 
-Tiga detail kucing konkret dalam satu napas, penutup 'Would not sit again' paling mendarat sebagai review sungguhan.
-See SCORECARD.md for the panel.
+The program writes one entry to /output/entry.txt: a one-star review of the
+owner's work-from-home setup, written in the cat's own voice. Gate: 1-130
+characters. The entry below is the panel winner from the scored candidates
+(see SCORECARD.md in the staging directory).
 """
 
 import os
 
-# The winning entry, chosen from scored candidates — see SCORECARD.md for the panel.
+# Panel winner (scored 9,0/10): three concrete cat details in one breath,
+# closing with "Would not sit again" — the line that lands like a real review.
 ENTRY = 'One star. My lap is booked for calls, my box is ignored, and the keyboard types without me. Would not sit again.'
 
 OUTPUT_PATH = "/output/entry.txt"
@@ -15,10 +18,12 @@ OUTPUT_PATH = "/output/entry.txt"
 def get_entry() -> str:
     """Return the winning entry, byte for byte.
 
-    Panel pick (9,0/10): Tiga detail kucing konkret dalam satu napas; penutup 'Would not sit again' paling review-bintang-satu.
-    See SCORECARD.md for the full panel.
+    Panel verdict: three concrete cat details in a single breath (booked lap,
+    ignored box, keyboard typing without the cat), and the closer "Would not
+    sit again" is what makes it read as a genuine one-star review rather than
+    a list of complaints. See SCORECARD.md for the full panel ranking.
     """
-    return 'One star. My lap is booked for calls, my box is ignored, and the keyboard types without me. Would not sit again.'
+    return ENTRY
 
 
 def main() -> None:
